@@ -1,6 +1,6 @@
 ### Hi, I'm Moiz 👋
 
-I'm a senior software engineer in New York. I've spent 8 years shipping iOS apps and the backends behind them. I'm currently at **[Atoms](https://atoms.com)** and building a consumer iOS app on the side.
+I'm a senior software engineer in New York. I've spent 8 years shipping iOS apps and the backends behind them. I'm currently at **[Atoms](https://atoms.com)**, and I'm always learning and building something on the side. Right now that's a consumer iOS app.
 
 Most of my work lives in private repos, so here's a summary of it.
 
